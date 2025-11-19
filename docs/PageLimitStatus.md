@@ -1,4 +1,4 @@
-# OpenapiClient::PageLimitStatus
+# RankVectors::PageLimitStatus
 
 ## Properties
 
@@ -11,9 +11,9 @@
 ## Example
 
 ```ruby
-require 'openapi_client'
+require 'rankvectors'
 
-instance = OpenapiClient::PageLimitStatus.new(
+instance = RankVectors::PageLimitStatus.new(
   limit: 1000,
   used: 150,
   remaining: 850

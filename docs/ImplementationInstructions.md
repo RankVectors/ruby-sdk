@@ -1,4 +1,4 @@
-# OpenapiClient::ImplementationInstructions
+# RankVectors::ImplementationInstructions
 
 ## Properties
 
@@ -14,9 +14,9 @@
 ## Example
 
 ```ruby
-require 'openapi_client'
+require 'rankvectors'
 
-instance = OpenapiClient::ImplementationInstructions.new(
+instance = RankVectors::ImplementationInstructions.new(
   suggestion_id: sugg-123,
   page_url: https://example.com/page,
   anchor_text: internal linking,

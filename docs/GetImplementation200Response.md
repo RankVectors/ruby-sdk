@@ -1,4 +1,4 @@
-# OpenapiClient::GetImplementation200Response
+# RankVectors::GetImplementation200Response
 
 ## Properties
 
@@ -10,9 +10,9 @@
 ## Example
 
 ```ruby
-require 'openapi_client'
+require 'rankvectors'
 
-instance = OpenapiClient::GetImplementation200Response.new(
+instance = RankVectors::GetImplementation200Response.new(
   success: true,
   implementation: null
 )

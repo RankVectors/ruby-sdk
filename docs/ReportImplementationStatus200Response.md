@@ -1,4 +1,4 @@
-# OpenapiClient::ReportImplementationStatus200Response
+# RankVectors::ReportImplementationStatus200Response
 
 ## Properties
 
@@ -10,9 +10,9 @@
 ## Example
 
 ```ruby
-require 'openapi_client'
+require 'rankvectors'
 
-instance = OpenapiClient::ReportImplementationStatus200Response.new(
+instance = RankVectors::ReportImplementationStatus200Response.new(
   success: true,
   message: Implementation status updated
 )

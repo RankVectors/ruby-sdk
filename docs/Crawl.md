@@ -1,4 +1,4 @@
-# OpenapiClient::Crawl
+# RankVectors::Crawl
 
 ## Properties
 
@@ -15,9 +15,9 @@
 ## Example
 
 ```ruby
-require 'openapi_client'
+require 'rankvectors'
 
-instance = OpenapiClient::Crawl.new(
+instance = RankVectors::Crawl.new(
   id: crawl-123,
   project_id: proj-123,
   status: completed,

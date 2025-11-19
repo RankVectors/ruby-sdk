@@ -1,4 +1,4 @@
-# OpenapiClient::VerifyContent200Response
+# RankVectors::VerifyContent200Response
 
 ## Properties
 
@@ -10,9 +10,9 @@
 ## Example
 
 ```ruby
-require 'openapi_client'
+require 'rankvectors'
 
-instance = OpenapiClient::VerifyContent200Response.new(
+instance = RankVectors::VerifyContent200Response.new(
   success: true,
   verification: null
 )

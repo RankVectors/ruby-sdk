@@ -1,4 +1,4 @@
-# OpenapiClient::VerifyContentRequest
+# RankVectors::VerifyContentRequest
 
 ## Properties
 
@@ -10,9 +10,9 @@
 ## Example
 
 ```ruby
-require 'openapi_client'
+require 'rankvectors'
 
-instance = OpenapiClient::VerifyContentRequest.new(
+instance = RankVectors::VerifyContentRequest.new(
   page_url: https://example.com/page,
   suggestion_id: sugg-123
 )

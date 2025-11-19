@@ -1,4 +1,4 @@
-# OpenapiClient::CustomCredentials
+# RankVectors::CustomCredentials
 
 ## Properties
 
@@ -10,9 +10,9 @@
 ## Example
 
 ```ruby
-require 'openapi_client'
+require 'rankvectors'
 
-instance = OpenapiClient::CustomCredentials.new(
+instance = RankVectors::CustomCredentials.new(
   webhook_url: https://yourapi.com/rankvectors-webhook,
   api_key: your-webhook-secret-key
 )

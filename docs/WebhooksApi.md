@@ -1,4 +1,4 @@
-# OpenapiClient::WebhooksApi
+# RankVectors::WebhooksApi
 
 All URIs are relative to *https://api.rankvectors.com*
 
@@ -20,23 +20,23 @@ Get step-by-step instructions for implementing a link
 
 ```ruby
 require 'time'
-require 'openapi_client'
+require 'rankvectors'
 # setup authorization
-OpenapiClient.configure do |config|
+RankVectors.configure do |config|
   # Configure API key authorization: ApiKeyAuth
   config.api_key['Authorization'] = 'YOUR API KEY'
   # Uncomment the following line to set a prefix for the API key, e.g. 'Bearer' (defaults to nil)
   # config.api_key_prefix['Authorization'] = 'Bearer'
 end
 
-api_instance = OpenapiClient::WebhooksApi.new
+api_instance = RankVectors::WebhooksApi.new
 suggestion_id = 'sugg-123' # String | ID of the suggestion to implement
 
 begin
   # Get implementation instructions
   result = api_instance.get_implementation_instructions(suggestion_id)
   p result
-rescue OpenapiClient::ApiError => e
+rescue RankVectors::ApiError => e
   puts "Error when calling WebhooksApi->get_implementation_instructions: #{e}"
 end
 ```
@@ -54,7 +54,7 @@ begin
   p status_code # => 2xx
   p headers # => { ... }
   p data # => <ImplementationInstructions>
-rescue OpenapiClient::ApiError => e
+rescue RankVectors::ApiError => e
   puts "Error when calling WebhooksApi->get_implementation_instructions_with_http_info: #{e}"
 end
 ```
@@ -91,23 +91,23 @@ Report the status of a link implementation
 
 ```ruby
 require 'time'
-require 'openapi_client'
+require 'rankvectors'
 # setup authorization
-OpenapiClient.configure do |config|
+RankVectors.configure do |config|
   # Configure API key authorization: ApiKeyAuth
   config.api_key['Authorization'] = 'YOUR API KEY'
   # Uncomment the following line to set a prefix for the API key, e.g. 'Bearer' (defaults to nil)
   # config.api_key_prefix['Authorization'] = 'Bearer'
 end
 
-api_instance = OpenapiClient::WebhooksApi.new
-report_implementation_status_request = OpenapiClient::ReportImplementationStatusRequest.new({suggestion_id: 'sugg-123', api_key: 'rv_1234567890abcdef', status: 'success'}) # ReportImplementationStatusRequest | 
+api_instance = RankVectors::WebhooksApi.new
+report_implementation_status_request = RankVectors::ReportImplementationStatusRequest.new({suggestion_id: 'sugg-123', api_key: 'rv_1234567890abcdef', status: 'success'}) # ReportImplementationStatusRequest | 
 
 begin
   # Report implementation status
   result = api_instance.report_implementation_status(report_implementation_status_request)
   p result
-rescue OpenapiClient::ApiError => e
+rescue RankVectors::ApiError => e
   puts "Error when calling WebhooksApi->report_implementation_status: #{e}"
 end
 ```
@@ -125,7 +125,7 @@ begin
   p status_code # => 2xx
   p headers # => { ... }
   p data # => <ReportImplementationStatus200Response>
-rescue OpenapiClient::ApiError => e
+rescue RankVectors::ApiError => e
   puts "Error when calling WebhooksApi->report_implementation_status_with_http_info: #{e}"
 end
 ```

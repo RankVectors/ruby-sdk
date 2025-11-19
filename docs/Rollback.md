@@ -1,4 +1,4 @@
-# OpenapiClient::Rollback
+# RankVectors::Rollback
 
 ## Properties
 
@@ -7,18 +7,16 @@
 | **id** | **String** | Unique rollback identifier |  |
 | **reason** | **String** | Reason for rollback |  |
 | **created_at** | **Time** | Rollback timestamp |  |
-| **credits_refunded** | **Float** | Credits refunded | [optional] |
 
 ## Example
 
 ```ruby
-require 'openapi_client'
+require 'rankvectors'
 
-instance = OpenapiClient::Rollback.new(
+instance = RankVectors::Rollback.new(
   id: rollback-123,
   reason: Incorrect link placement,
-  created_at: 2025-01-15T10:00Z,
-  credits_refunded: 0.5
+  created_at: 2025-01-15T10:00Z
 )
 ```
 

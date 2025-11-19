@@ -1,4 +1,4 @@
-# OpenapiClient::PageInfo
+# RankVectors::PageInfo
 
 ## Properties
 
@@ -12,9 +12,9 @@
 ## Example
 
 ```ruby
-require 'openapi_client'
+require 'rankvectors'
 
-instance = OpenapiClient::PageInfo.new(
+instance = RankVectors::PageInfo.new(
   url: https://example.com/page,
   title: Page Title,
   description: Page description,

@@ -1,4 +1,4 @@
-# OpenapiClient::ProjectCount
+# RankVectors::ProjectCount
 
 ## Properties
 
@@ -10,9 +10,9 @@
 ## Example
 
 ```ruby
-require 'openapi_client'
+require 'rankvectors'
 
-instance = OpenapiClient::ProjectCount.new(
+instance = RankVectors::ProjectCount.new(
   pages: 150,
   suggestions: 25
 )

@@ -1,4 +1,4 @@
-# OpenapiClient::ChangeResult
+# RankVectors::ChangeResult
 
 ## Properties
 
@@ -12,9 +12,9 @@
 ## Example
 
 ```ruby
-require 'openapi_client'
+require 'rankvectors'
 
-instance = OpenapiClient::ChangeResult.new(
+instance = RankVectors::ChangeResult.new(
   page_url: https://example.com/page,
   change_status: same,
   visibility: visible,

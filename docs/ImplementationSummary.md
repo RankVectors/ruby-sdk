@@ -1,4 +1,4 @@
-# OpenapiClient::ImplementationSummary
+# RankVectors::ImplementationSummary
 
 ## Properties
 
@@ -7,18 +7,18 @@
 | **total** | **Integer** | Total number of implementations |  |
 | **succeeded** | **Integer** | Number of successful implementations |  |
 | **failed** | **Integer** | Number of failed implementations |  |
-| **credits_used** | **Float** | Total credits used |  |
+| **pages_affected** | **Integer** | Total links/pages affected |  |
 
 ## Example
 
 ```ruby
-require 'openapi_client'
+require 'rankvectors'
 
-instance = OpenapiClient::ImplementationSummary.new(
+instance = RankVectors::ImplementationSummary.new(
   total: 2,
   succeeded: 2,
   failed: 0,
-  credits_used: 2
+  pages_affected: 2
 )
 ```
 

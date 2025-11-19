@@ -1,4 +1,4 @@
-# OpenapiClient::ImplementationRequest
+# RankVectors::ImplementationRequest
 
 ## Properties
 
@@ -13,9 +13,9 @@
 ## Example
 
 ```ruby
-require 'openapi_client'
+require 'rankvectors'
 
-instance = OpenapiClient::ImplementationRequest.new(
+instance = RankVectors::ImplementationRequest.new(
   suggestion_ids: [&quot;sugg-1&quot;,&quot;sugg-2&quot;],
   platform: custom,
   credentials: null,

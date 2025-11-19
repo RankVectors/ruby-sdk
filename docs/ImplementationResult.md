@@ -1,4 +1,4 @@
-# OpenapiClient::ImplementationResult
+# RankVectors::ImplementationResult
 
 ## Properties
 
@@ -6,19 +6,19 @@
 | ---- | ---- | ----------- | ----- |
 | **success** | **Boolean** | Whether implementation succeeded |  |
 | **implementation_id** | **String** | Implementation identifier | [optional] |
-| **credits_used** | **Float** | Credits consumed | [optional] |
+| **pages_affected** | **Integer** | Number of links/pages modified in this operation | [optional] |
 | **error** | **String** | Error message if failed | [optional] |
 
 ## Example
 
 ```ruby
-require 'openapi_client'
+require 'rankvectors'
 
-instance = OpenapiClient::ImplementationResult.new(
+instance = RankVectors::ImplementationResult.new(
   success: true,
   implementation_id: impl-123,
-  credits_used: 1,
-  error: Insufficient credits
+  pages_affected: 1,
+  error: Validation failed
 )
 ```
 

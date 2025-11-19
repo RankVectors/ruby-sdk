@@ -1,4 +1,4 @@
-# OpenapiClient::ContentVerification
+# RankVectors::ContentVerification
 
 ## Properties
 
@@ -11,9 +11,9 @@
 ## Example
 
 ```ruby
-require 'openapi_client'
+require 'rankvectors'
 
-instance = OpenapiClient::ContentVerification.new(
+instance = RankVectors::ContentVerification.new(
   safe: true,
   reason: Page is same,
   change_result: null

@@ -1,4 +1,4 @@
-# OpenapiClient::StartCrawlRequest
+# RankVectors::StartCrawlRequest
 
 ## Properties
 
@@ -9,9 +9,9 @@
 ## Example
 
 ```ruby
-require 'openapi_client'
+require 'rankvectors'
 
-instance = OpenapiClient::StartCrawlRequest.new(
+instance = RankVectors::StartCrawlRequest.new(
   limit: 100
 )
 ```

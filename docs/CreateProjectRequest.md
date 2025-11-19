@@ -1,4 +1,4 @@
-# OpenapiClient::CreateProjectRequest
+# RankVectors::CreateProjectRequest
 
 ## Properties
 
@@ -30,9 +30,9 @@
 ## Example
 
 ```ruby
-require 'openapi_client'
+require 'rankvectors'
 
-instance = OpenapiClient::CreateProjectRequest.new(
+instance = RankVectors::CreateProjectRequest.new(
   name: My Website,
   domain: https://example.com,
   prompt: Only crawl blog posts and documentation,

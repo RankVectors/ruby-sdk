@@ -1,4 +1,4 @@
-# OpenapiClient::PeriodCharges
+# RankVectors::PeriodCharges
 
 ## Properties
 
@@ -11,9 +11,9 @@
 ## Example
 
 ```ruby
-require 'openapi_client'
+require 'rankvectors'
 
-instance = OpenapiClient::PeriodCharges.new(
+instance = RankVectors::PeriodCharges.new(
   start_date: 2025-01-01T00:00Z,
   end_date: 2025-01-31T23:59:59Z,
   total_charges: 25.5

@@ -1,4 +1,4 @@
-# OpenapiClient::UpdateSuggestionRequest
+# RankVectors::UpdateSuggestionRequest
 
 ## Properties
 
@@ -9,9 +9,9 @@
 ## Example
 
 ```ruby
-require 'openapi_client'
+require 'rankvectors'
 
-instance = OpenapiClient::UpdateSuggestionRequest.new(
+instance = RankVectors::UpdateSuggestionRequest.new(
   status: approved
 )
 ```

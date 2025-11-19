@@ -1,4 +1,4 @@
-# OpenapiClient::LinkOpportunity
+# RankVectors::LinkOpportunity
 
 ## Properties
 
@@ -14,9 +14,9 @@
 ## Example
 
 ```ruby
-require 'openapi_client'
+require 'rankvectors'
 
-instance = OpenapiClient::LinkOpportunity.new(
+instance = RankVectors::LinkOpportunity.new(
   relevance_score: 0.85,
   anchor_text: internal linking,
   context: Learn more about internal linking strategies.,

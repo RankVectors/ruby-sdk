@@ -1,4 +1,4 @@
-# OpenapiClient::ReportImplementationStatusRequest
+# RankVectors::ReportImplementationStatusRequest
 
 ## Properties
 
@@ -11,9 +11,9 @@
 ## Example
 
 ```ruby
-require 'openapi_client'
+require 'rankvectors'
 
-instance = OpenapiClient::ReportImplementationStatusRequest.new(
+instance = RankVectors::ReportImplementationStatusRequest.new(
   suggestion_id: sugg-123,
   api_key: rv_1234567890abcdef,
   status: success

@@ -1,4 +1,4 @@
-# OpenapiClient::ImplementationsApi
+# RankVectors::ImplementationsApi
 
 All URIs are relative to *https://api.rankvectors.com*
 
@@ -22,16 +22,16 @@ Get detailed information about a specific implementation
 
 ```ruby
 require 'time'
-require 'openapi_client'
+require 'rankvectors'
 # setup authorization
-OpenapiClient.configure do |config|
+RankVectors.configure do |config|
   # Configure API key authorization: ApiKeyAuth
   config.api_key['Authorization'] = 'YOUR API KEY'
   # Uncomment the following line to set a prefix for the API key, e.g. 'Bearer' (defaults to nil)
   # config.api_key_prefix['Authorization'] = 'Bearer'
 end
 
-api_instance = OpenapiClient::ImplementationsApi.new
+api_instance = RankVectors::ImplementationsApi.new
 project_id = 'proj-123' # String | Unique identifier for the project
 implementation_id = 'impl-123' # String | Unique identifier for the implementation
 
@@ -39,7 +39,7 @@ begin
   # Get implementation details
   result = api_instance.get_implementation(project_id, implementation_id)
   p result
-rescue OpenapiClient::ApiError => e
+rescue RankVectors::ApiError => e
   puts "Error when calling ImplementationsApi->get_implementation: #{e}"
 end
 ```
@@ -57,7 +57,7 @@ begin
   p status_code # => 2xx
   p headers # => { ... }
   p data # => <GetImplementation200Response>
-rescue OpenapiClient::ApiError => e
+rescue RankVectors::ApiError => e
   puts "Error when calling ImplementationsApi->get_implementation_with_http_info: #{e}"
 end
 ```
@@ -95,24 +95,24 @@ Implement one or more link suggestions
 
 ```ruby
 require 'time'
-require 'openapi_client'
+require 'rankvectors'
 # setup authorization
-OpenapiClient.configure do |config|
+RankVectors.configure do |config|
   # Configure API key authorization: ApiKeyAuth
   config.api_key['Authorization'] = 'YOUR API KEY'
   # Uncomment the following line to set a prefix for the API key, e.g. 'Bearer' (defaults to nil)
   # config.api_key_prefix['Authorization'] = 'Bearer'
 end
 
-api_instance = OpenapiClient::ImplementationsApi.new
+api_instance = RankVectors::ImplementationsApi.new
 project_id = 'proj-123' # String | Unique identifier for the project
-implementation_request = OpenapiClient::ImplementationRequest.new({suggestion_ids: ["sugg-1", "sugg-2"], platform: 'custom', credentials: OpenapiClient::CustomCredentials.new({webhook_url: 'https://yourapi.com/rankvectors-webhook', api_key: 'your-webhook-secret-key'})}) # ImplementationRequest | 
+implementation_request = RankVectors::ImplementationRequest.new({suggestion_ids: ["sugg-1", "sugg-2"], platform: 'custom', credentials: RankVectors::CustomCredentials.new({webhook_url: 'https://yourapi.com/rankvectors-webhook', api_key: 'your-webhook-secret-key'})}) # ImplementationRequest | 
 
 begin
   # Implement link suggestions
   result = api_instance.implement_links(project_id, implementation_request)
   p result
-rescue OpenapiClient::ApiError => e
+rescue RankVectors::ApiError => e
   puts "Error when calling ImplementationsApi->implement_links: #{e}"
 end
 ```
@@ -130,7 +130,7 @@ begin
   p status_code # => 2xx
   p headers # => { ... }
   p data # => <ImplementationResponse>
-rescue OpenapiClient::ApiError => e
+rescue RankVectors::ApiError => e
   puts "Error when calling ImplementationsApi->implement_links_with_http_info: #{e}"
 end
 ```
@@ -168,16 +168,16 @@ Get implementation history for a project
 
 ```ruby
 require 'time'
-require 'openapi_client'
+require 'rankvectors'
 # setup authorization
-OpenapiClient.configure do |config|
+RankVectors.configure do |config|
   # Configure API key authorization: ApiKeyAuth
   config.api_key['Authorization'] = 'YOUR API KEY'
   # Uncomment the following line to set a prefix for the API key, e.g. 'Bearer' (defaults to nil)
   # config.api_key_prefix['Authorization'] = 'Bearer'
 end
 
-api_instance = OpenapiClient::ImplementationsApi.new
+api_instance = RankVectors::ImplementationsApi.new
 project_id = 'proj-123' # String | Unique identifier for the project
 opts = {
   status: 'pending', # String | Filter by implementation status
@@ -190,7 +190,7 @@ begin
   # List implementations
   result = api_instance.list_implementations(project_id, opts)
   p result
-rescue OpenapiClient::ApiError => e
+rescue RankVectors::ApiError => e
   puts "Error when calling ImplementationsApi->list_implementations: #{e}"
 end
 ```
@@ -208,7 +208,7 @@ begin
   p status_code # => 2xx
   p headers # => { ... }
   p data # => <ListImplementations200Response>
-rescue OpenapiClient::ApiError => e
+rescue RankVectors::ApiError => e
   puts "Error when calling ImplementationsApi->list_implementations_with_http_info: #{e}"
 end
 ```
@@ -243,31 +243,31 @@ end
 
 Rollback implementation
 
-Undo a link implementation and restore original content
+Undo a link implementation and restore original content.  Rollback is universally available for all platforms: - WordPress (via custom/webhook) - Shopify (direct API) - Vercel (via custom/webhook) - Webflow (via custom/webhook) - Contentful (via custom/webhook) - Custom (via webhook)  The rollback process restores the original content that was stored during implementation. 
 
 ### Examples
 
 ```ruby
 require 'time'
-require 'openapi_client'
+require 'rankvectors'
 # setup authorization
-OpenapiClient.configure do |config|
+RankVectors.configure do |config|
   # Configure API key authorization: ApiKeyAuth
   config.api_key['Authorization'] = 'YOUR API KEY'
   # Uncomment the following line to set a prefix for the API key, e.g. 'Bearer' (defaults to nil)
   # config.api_key_prefix['Authorization'] = 'Bearer'
 end
 
-api_instance = OpenapiClient::ImplementationsApi.new
+api_instance = RankVectors::ImplementationsApi.new
 project_id = 'proj-123' # String | Unique identifier for the project
 implementation_id = 'impl-123' # String | Unique identifier for the implementation
-rollback_implementation_request = OpenapiClient::RollbackImplementationRequest.new({reason: 'Incorrect link placement'}) # RollbackImplementationRequest | 
+rollback_implementation_request = RankVectors::RollbackImplementationRequest.new # RollbackImplementationRequest | 
 
 begin
   # Rollback implementation
   result = api_instance.rollback_implementation(project_id, implementation_id, rollback_implementation_request)
   p result
-rescue OpenapiClient::ApiError => e
+rescue RankVectors::ApiError => e
   puts "Error when calling ImplementationsApi->rollback_implementation: #{e}"
 end
 ```
@@ -285,7 +285,7 @@ begin
   p status_code # => 2xx
   p headers # => { ... }
   p data # => <RollbackImplementation200Response>
-rescue OpenapiClient::ApiError => e
+rescue RankVectors::ApiError => e
   puts "Error when calling ImplementationsApi->rollback_implementation_with_http_info: #{e}"
 end
 ```

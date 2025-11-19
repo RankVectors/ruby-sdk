@@ -1,4 +1,4 @@
-# OpenapiClient::DeleteProject200Response
+# RankVectors::DeleteProject200Response
 
 ## Properties
 
@@ -10,9 +10,9 @@
 ## Example
 
 ```ruby
-require 'openapi_client'
+require 'rankvectors'
 
-instance = OpenapiClient::DeleteProject200Response.new(
+instance = RankVectors::DeleteProject200Response.new(
   success: true,
   message: Project deleted successfully
 )

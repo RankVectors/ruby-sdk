@@ -1,4 +1,4 @@
-# OpenapiClient::GenerateSuggestions200Response
+# RankVectors::GenerateSuggestions200Response
 
 ## Properties
 
@@ -6,16 +6,18 @@
 | ---- | ---- | ----------- | ----- |
 | **success** | **Boolean** |  | [optional] |
 | **count** | **Integer** | Number of suggestions generated | [optional] |
+| **auto_approved** | **Integer** | Number of suggestions auto-approved | [optional] |
 | **opportunities** | [**Array&lt;LinkOpportunity&gt;**](LinkOpportunity.md) | Top 10 opportunities preview | [optional] |
 
 ## Example
 
 ```ruby
-require 'openapi_client'
+require 'rankvectors'
 
-instance = OpenapiClient::GenerateSuggestions200Response.new(
+instance = RankVectors::GenerateSuggestions200Response.new(
   success: true,
   count: 15,
+  auto_approved: 10,
   opportunities: null
 )
 ```

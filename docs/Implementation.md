@@ -1,4 +1,4 @@
-# OpenapiClient::Implementation
+# RankVectors::Implementation
 
 ## Properties
 
@@ -8,7 +8,7 @@
 | **status** | **String** | Implementation status |  |
 | **platform** | **String** | Platform used |  |
 | **implementation_method** | **String** | Implementation method | [optional] |
-| **credits_used** | **Float** | Credits consumed |  |
+| **credits_used** | **Float** | Credits consumed | [optional] |
 | **created_at** | **Time** | Implementation start timestamp |  |
 | **completed_at** | **Time** | Implementation completion timestamp | [optional] |
 | **metadata** | **Hash&lt;String, Object&gt;** | Platform-specific metadata | [optional] |
@@ -18,9 +18,9 @@
 ## Example
 
 ```ruby
-require 'openapi_client'
+require 'rankvectors'
 
-instance = OpenapiClient::Implementation.new(
+instance = RankVectors::Implementation.new(
   id: impl-123,
   status: success,
   platform: custom,

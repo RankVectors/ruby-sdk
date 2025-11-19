@@ -1,4 +1,4 @@
-# OpenapiClient::GenerateSuggestionsRequest
+# RankVectors::GenerateSuggestionsRequest
 
 ## Properties
 
@@ -9,9 +9,9 @@
 ## Example
 
 ```ruby
-require 'openapi_client'
+require 'rankvectors'
 
-instance = OpenapiClient::GenerateSuggestionsRequest.new(
+instance = RankVectors::GenerateSuggestionsRequest.new(
   min_relevance_score: 0.7
 )
 ```

@@ -1,4 +1,4 @@
-# OpenapiClient::Project
+# RankVectors::Project
 
 ## Properties
 
@@ -35,9 +35,9 @@
 ## Example
 
 ```ruby
-require 'openapi_client'
+require 'rankvectors'
 
-instance = OpenapiClient::Project.new(
+instance = RankVectors::Project.new(
   id: proj-123,
   name: My Website,
   domain: https://example.com,

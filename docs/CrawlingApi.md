@@ -1,4 +1,4 @@
-# OpenapiClient::CrawlingApi
+# RankVectors::CrawlingApi
 
 All URIs are relative to *https://api.rankvectors.com*
 
@@ -20,23 +20,23 @@ Get the crawl history for a project
 
 ```ruby
 require 'time'
-require 'openapi_client'
+require 'rankvectors'
 # setup authorization
-OpenapiClient.configure do |config|
+RankVectors.configure do |config|
   # Configure API key authorization: ApiKeyAuth
   config.api_key['Authorization'] = 'YOUR API KEY'
   # Uncomment the following line to set a prefix for the API key, e.g. 'Bearer' (defaults to nil)
   # config.api_key_prefix['Authorization'] = 'Bearer'
 end
 
-api_instance = OpenapiClient::CrawlingApi.new
+api_instance = RankVectors::CrawlingApi.new
 project_id = 'proj-123' # String | Unique identifier for the project
 
 begin
   # Get crawl history
   result = api_instance.get_crawl_history(project_id)
   p result
-rescue OpenapiClient::ApiError => e
+rescue RankVectors::ApiError => e
   puts "Error when calling CrawlingApi->get_crawl_history: #{e}"
 end
 ```
@@ -54,7 +54,7 @@ begin
   p status_code # => 2xx
   p headers # => { ... }
   p data # => <Array<Crawl>>
-rescue OpenapiClient::ApiError => e
+rescue RankVectors::ApiError => e
   puts "Error when calling CrawlingApi->get_crawl_history_with_http_info: #{e}"
 end
 ```
@@ -91,26 +91,26 @@ Start crawling a website to analyze content for link opportunities
 
 ```ruby
 require 'time'
-require 'openapi_client'
+require 'rankvectors'
 # setup authorization
-OpenapiClient.configure do |config|
+RankVectors.configure do |config|
   # Configure API key authorization: ApiKeyAuth
   config.api_key['Authorization'] = 'YOUR API KEY'
   # Uncomment the following line to set a prefix for the API key, e.g. 'Bearer' (defaults to nil)
   # config.api_key_prefix['Authorization'] = 'Bearer'
 end
 
-api_instance = OpenapiClient::CrawlingApi.new
+api_instance = RankVectors::CrawlingApi.new
 project_id = 'proj-123' # String | Unique identifier for the project
 opts = {
-  start_crawl_request: OpenapiClient::StartCrawlRequest.new # StartCrawlRequest | 
+  start_crawl_request: RankVectors::StartCrawlRequest.new # StartCrawlRequest | 
 }
 
 begin
   # Start website crawl
   result = api_instance.start_crawl(project_id, opts)
   p result
-rescue OpenapiClient::ApiError => e
+rescue RankVectors::ApiError => e
   puts "Error when calling CrawlingApi->start_crawl: #{e}"
 end
 ```
@@ -128,7 +128,7 @@ begin
   p status_code # => 2xx
   p headers # => { ... }
   p data # => <Crawl>
-rescue OpenapiClient::ApiError => e
+rescue RankVectors::ApiError => e
   puts "Error when calling CrawlingApi->start_crawl_with_http_info: #{e}"
 end
 ```

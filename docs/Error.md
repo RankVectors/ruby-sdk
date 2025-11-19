@@ -1,4 +1,4 @@
-# OpenapiClient::Error
+# RankVectors::Error
 
 ## Properties
 
@@ -12,9 +12,9 @@
 ## Example
 
 ```ruby
-require 'openapi_client'
+require 'rankvectors'
 
-instance = OpenapiClient::Error.new(
+instance = RankVectors::Error.new(
   error: Invalid parameters,
   details: Name and domain are required,
   code: VALIDATION_ERROR,
